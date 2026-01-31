@@ -1,0 +1,1 @@
+../src/BlazorWasm.PageFx/README.md
